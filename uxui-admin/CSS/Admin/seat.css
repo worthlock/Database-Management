@@ -1,0 +1,120 @@
+@import "base.css";
+
+/* ── SEAT BOX（外層深色大面板） ── */
+.seat-box {
+  background: var(--bg-input);
+  border-radius: var(--radius-sm);
+  padding: 24px;
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ── JS 動態橫向數字列 ── */
+.seat-col-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;             /* 與座位左右間距一致 */
+  margin-bottom: 8px;   
+}
+
+/* 用來對齊左側數字欄的隱形區塊：
+   寬度 = 左側數字(20px) + 佈局間距(12px) + 白底左內襯(10px) = 42px */
+.seat-corner-spacer {
+  width: 42px;
+  flex-shrink: 0;
+}
+
+.seat-col-header .col-num {
+  width: 28px;          /* 與座位寬度一致 */
+  text-align: center;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.seat-col-header .col-aisle {
+  width: 12px;          /* 與座位走道寬度一致 */
+  flex-shrink: 0;
+}
+
+/* ── 主排版（包裹左字欄與右白區） ── */
+.seat-main-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;            /* 直向數字與白底大卡片的物理間距 */
+}
+
+/* ── 直向數字欄 ── */
+.seat-label-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;             /* 與座位列的上下 gap 保持同步 */
+  padding-top: 10px;    /* 等於白底的 top-padding，讓數字 1 與第一排座位齊平 */
+}
+
+.seat-row-label {
+  width: 20px;
+  height: 28px;         /* 與座位高度一致，確保垂直置中 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: bold;
+}
+
+/* ── 白底區 ── */
+.seat-area {
+  background: #ffffff;
+  padding: 10px;                  /* 四周外推內襯留白 10px */
+  border-radius: var(--radius);   
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  
+  display: flex;
+  flex-direction: column;
+  gap: 6px;                       /* 橫列與橫列之間的上下間距 */
+}
+
+/* 每一行座位（純 Flex 排列） ── */
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;                       /* 座位左右間距 */
+}
+
+/* 下方純座位區的走道定義 */
+.seat-aisle {
+  width: 12px;
+  flex-shrink: 0;
+}
+
+/* ── 座位本體（灰色） ── */
+.seat {
+  width: 28px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.08); 
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.seat:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.seat.blocked {
+  background: rgba(224, 82, 82, 0.2);
+  border-color: rgba(224, 82, 82, 0.6);
+}
+
+/* ── 下方說明文字 ── */
+.seat-note, .available {
+  margin-top: 20px;
+  font-size: 16px;
+  color: var(--text-muted);
+  text-align: center;
+}

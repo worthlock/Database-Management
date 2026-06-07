@@ -1,0 +1,151 @@
+body {
+    background: var(--bg-dark);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1200px;
+  }
+
+  /* ── header ── */
+  .header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+  }
+
+  .user-avatar {
+    width: 45px;
+    height: 45px;
+    background: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+  }
+
+  /* ── search bar ── */
+  .search-filter-bar {
+    border: 2px dashed var(--text-dim);
+    border-radius: 30px;
+    padding: 12px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+  }
+
+  .filter-select {
+    background: white;
+    color: #333;
+    border: none;
+    padding: 8px 35px 8px 15px;
+    border-radius: var(--radius-xs);
+    font-size: 0.95rem;
+    min-width: 150px;
+    appearance: none;
+    cursor: pointer;
+  }
+
+  .search-divider {
+    width: 1px;
+    height: 25px;
+    background: var(--text-dim);
+  }
+
+  .search-btn {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  .search-btn:hover {
+    color: var(--text-secondary);
+  }
+
+  /* ── order card ── */
+  .order-card {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+  }
+
+  .order-info h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+
+  .order-details-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+  }
+
+  /* ── delete button ── */
+  .delete-order-btn {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1rem;
+    border-radius: var(--radius-xs);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: 0.2s;
+    white-space: nowrap;
+  }
+
+  .delete-order-btn:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+  }
+
+  /* ── RWD ── */
+  @media (max-width: 768px) {
+    .order-card {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .search-filter-bar {
+      flex-direction: column;
+      width: 100%;
+      border-radius: var(--radius-sm);
+    }
+
+    .filter-select {
+      width: 100%;
+    }
+
+    .search-divider {
+      display: none;
+    }
+  }

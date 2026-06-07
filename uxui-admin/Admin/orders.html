@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>訂單資料(管理員)</title>
+
+  <!-- 字體統一 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- 載入顏色設定 -->
+  <link rel="stylesheet" href="../CSS/Admin/base.css" />
+
+  <!-- Modal CSS 導入 -->
+  <link rel="stylesheet" href="../CSS/Admin/admin-modal.css">
+
+  <link rel="stylesheet" href="../CSS/Admin/order.css">
+
+  <style>
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header-bar">
+    <h2>訂單資料(管理員)</h2>
+    <div class="user-menu-container">
+      <div class="user-box" id="userAvatarBtn">
+        <div class="user-avatar">
+          <i class="fa-solid fa-user"></i>
+        </div>
+      </div>
+      
+      <div class="admin-modal" id="userModal">
+        <div class="admin-modal-content">
+          <button class="menu-btn">管理員介面</button>
+          <button class="menu-btn">訂單資料</button>
+          <button class="menu-btn">登出</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="search-filter-bar">
+    <select class="filter-select">
+      <option>訂單編號</option>
+    </select>
+    <select class="filter-select">
+      <option>活動ID</option>
+    </select>
+    <select class="filter-select">
+      <option>會員ID</option>
+    </select>
+
+    <div class="search-divider"></div>
+
+    <button class="search-btn">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+  </div>
+
+  <div class="order-card">
+    <div class="order-info">
+      <h3>嘉大演唱會</h3>
+      <ul class="order-details-list">
+        <li>訂單編號：XXXXXXXXXXXX</li>
+        <li>會員ID：XXXXXXXXXXXX</li>
+        <li>活動ID：XXXXXXXXXXXX</li>
+        <li>訂購時間：3056 12/30 15:30</li>
+        <li>數量：1</li>
+        <li>價格：15603</li>
+        <li>場次：新民校區 國際會議廳 20:00</li>
+        <li>座位：1-1</li>
+      </ul>
+    </div>
+
+    <button class="delete-order-btn">
+      <i class="fa-solid fa-trash-can"></i>
+      刪除訂單
+    </button>
+  </div>
+
+</div>
+
+<!-- Modal 導入 -->
+<script src="../JS/Admin/admin-modal.js"></script>
+
+<script>
+</script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* 確保定位基準 */
+.user-menu-container {
+  position: relative;
+  display: inline-block;
+  justify-content: right;
+}
+
+/* Modal 主體 */
+.admin-modal {
+  display: none; /* 預設隱藏 */
+  position: absolute;
+  top: 65px;    /* 根據頭像高度調整，讓它剛好在頭像下方 */
+  right: 0;     /* 靠右對齊頭像邊緣 */
+  width: 280px; /* 寬度調整 */
+  background-color: #e2e8f0; 
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  z-index: 1000; /* 確保不會被下方的活動卡片遮擋 */
+}
+
+/* 當 JS 加上 .show 類別時顯示 */
+.admin-modal.show {
+  display: block;
+}
+
+/* 內層排版 */
+.admin-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* 按鈕之間的間距 */
+}
+
+/* 選單按鈕樣式 */
+.menu-btn {
+  width: 100%;
+  height: 45px;
+  background-color: #a3a1c9; 
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+/* 滑鼠滑過按鈕變色 */
+.menu-btn:hover {
+  background-color: #8b89b5;
+  transform: translateY(-1px);
+}
+
+.menu-btn:active {
+  transform: translateY(0);
+}
+

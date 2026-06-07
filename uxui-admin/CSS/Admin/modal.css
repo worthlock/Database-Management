@@ -1,0 +1,74 @@
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.35);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  width: 82%;
+  height: 70vh;
+  background: var(--bg-input);
+  border-radius: var(--radius-sm);
+  position: relative;
+  padding: 60px;
+}
+
+.close {
+  position: absolute;
+  right: 40px;
+  top: 25px;
+  font-size: 80px;
+  cursor: pointer;
+}
+
+.modal-title {
+  text-align: center;
+  font-size: 64px;
+  margin-bottom: 60px;
+}
+
+.modal-form {
+  width: 45%;
+  margin: auto;
+}
+
+.modal-input {
+  margin-bottom: 50px;
+}
+
+.modal-input input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 4px solid var(--border-panel);
+  padding: 15px 0;
+  color: var(--text-primary);
+  font-size: 28px;
+  outline: none;
+}
+
+.modal-input input::placeholder {
+  color: #8d89b5;
+}
+
+.modal-submit {
+  width: 340px;
+  height: 70px;
+  background: var(--accent);
+  border: none;
+  color: white;
+  font-size: 36px;
+  border-radius: 5px;
+  display: block;
+  margin: 100px auto 0;
+  cursor: pointer;
+}
+
